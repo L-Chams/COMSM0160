@@ -1,0 +1,27 @@
+INPUT: "noise"
+pad: "reflection"
+reg_noise_std: 0.03333333333333333
+learning_rate: 0.01
+num_iter: 6000
+input_depth: 32
+upsampling_factor: 16
+noise_experiment: False
+noise_std: 0.1
+
+hr_datapath: "data/DIV2K_valid_HR_subset/"
+lr_datapath: "data/DIV2K_valid_LR_x8_subset/"
+
+validation_image_ids:
+  - "0802"
+  - "0804"
+  - "0805"
+  - "0812"
+  - "0817"
+  - "0821"
+  - "0830"
+  - "0851"
+  - "0855"
+  - "0856"
+
+evaluation_results_path: "results/DIP/16x_validation_dip_evaluation_results.csv"
+image_results_dir: "results/DIP/16x_validation_dip_image_results"

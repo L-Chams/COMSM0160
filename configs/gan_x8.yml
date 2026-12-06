@@ -1,0 +1,26 @@
+# Model parameters
+upsampling_factor: 8
+patch_size: 256
+batch_size: 8
+padding_mode: "zeros"
+leaky_slope: 0.01
+
+# Training parameters
+pretrain_epochs: 150
+num_epoch: 400
+# Used to load an existing trained generator or save the final weights.
+trained_generator_path: "training_checkpoints_x8/gan_x8_trained_generator.pth"
+resume_checkpoint_path: "training_checkpoints_x8/ckpt_epoch_0025.pth"
+pretrained_generator_path: "training_checkpoints_x8/gan_x8_pretrained_generator.pth"
+checkpoint_dir: "training_checkpoints_x8"
+
+# Results
+training_results_dir: "gan_training_results_x8"
+evaluation_results_dir: "gan_evaluation_results_x8"
+
+
+# Data
+train_hr: "data/DIV2K_train_HR"
+train_lr: "data/DIV2K_train_LR_x8"
+valid_hr: "data/DIV2K_valid_HR_subset"
+valid_lr: "data/DIV2K_valid_LR_x8_subset"
